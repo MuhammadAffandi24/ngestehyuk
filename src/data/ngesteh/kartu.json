@@ -1,0 +1,8 @@
+[
+  { "Periode": "Kuliah", "Cuaca": "Cerah", "Jumat": 14, "Sabtu-Minggu": 14, "Senin-Kamis": 15 },
+  { "Periode": "Kuliah", "Cuaca": "Hujan", "Jumat": 11, "Sabtu-Minggu": 10, "Senin-Kamis": 12 },
+  { "Periode": "Kuliah", "Cuaca": "Panas", "Jumat": 16, "Sabtu-Minggu": 15, "Senin-Kamis": 17 },
+  { "Periode": "Libur", "Cuaca": "Cerah", "Jumat": 10, "Sabtu-Minggu": 9, "Senin-Kamis": 11 },
+  { "Periode": "Libur", "Cuaca": "Hujan", "Jumat": 6, "Sabtu-Minggu": 6, "Senin-Kamis": 8 },
+  { "Periode": "Libur", "Cuaca": "Panas", "Jumat": 11, "Sabtu-Minggu": 11, "Senin-Kamis": 13 }
+]

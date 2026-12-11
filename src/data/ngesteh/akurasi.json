@@ -1,0 +1,6 @@
+[
+  { "model": "Cara pemilik (12-15 porsi)", "MAE (porsi)": 4.24, "RMSE (porsi)": 4.98, "MAPE (%)": 57.1 },
+  { "model": "Rata-rata 7 hari", "MAE (porsi)": 2.83, "RMSE (porsi)": 3.72, "MAPE (%)": 33.83 },
+  { "model": "Regresi linear", "MAE (porsi)": 2.92, "RMSE (porsi)": 3.45, "MAPE (%)": 33.02 },
+  { "model": "Decision tree", "MAE (porsi)": 2.9, "RMSE (porsi)": 3.65, "MAPE (%)": 32.91 }
+]

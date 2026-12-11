@@ -1,0 +1,179 @@
+{
+  "regresi": [
+    {
+      "cadangan": 0,
+      "Rata-rata disiapkan": 10.796610169491526,
+      "Kelebihan persiapan (%)": 15.541601255886969,
+      "Total porsi sisa": 99.0,
+      "Hari kehabisan": 22,
+      "Pembeli tidak terlayani": 72.0,
+      "Biaya (Rp)": 1111500.0
+    },
+    {
+      "cadangan": 1,
+      "Rata-rata disiapkan": 11.796610169491526,
+      "Kelebihan persiapan (%)": 19.54022988505747,
+      "Total porsi sisa": 136.0,
+      "Hari kehabisan": 19,
+      "Pembeli tidak terlayani": 50.0,
+      "Biaya (Rp)": 1209000.0
+    },
+    {
+      "cadangan": 2,
+      "Rata-rata disiapkan": 12.796610169491526,
+      "Kelebihan persiapan (%)": 23.311258278145697,
+      "Total porsi sisa": 176.0,
+      "Hari kehabisan": 15,
+      "Pembeli tidak terlayani": 31.0,
+      "Biaya (Rp)": 1345500.0
+    },
+    {
+      "cadangan": 3,
+      "Rata-rata disiapkan": 13.796610169491526,
+      "Kelebihan persiapan (%)": 27.027027027027028,
+      "Total porsi sisa": 220.0,
+      "Hari kehabisan": 9,
+      "Pembeli tidak terlayani": 16.0,
+      "Biaya (Rp)": 1534000.0
+    },
+    {
+      "cadangan": 4,
+      "Rata-rata disiapkan": 14.796610169491526,
+      "Kelebihan persiapan (%)": 30.927835051546392,
+      "Total porsi sisa": 270.0,
+      "Hari kehabisan": 6,
+      "Pembeli tidak terlayani": 7.0,
+      "Biaya (Rp)": 1800500.0
+    },
+    {
+      "cadangan": 5,
+      "Rata-rata disiapkan": 15.796610169491526,
+      "Kelebihan persiapan (%)": 34.656652360515025,
+      "Total porsi sisa": 323.0,
+      "Hari kehabisan": 1,
+      "Pembeli tidak terlayani": 1.0,
+      "Biaya (Rp)": 2106000.0
+    }
+  ],
+  "tree": [
+    {
+      "cadangan": 0,
+      "Rata-rata disiapkan": 10.35593220338983,
+      "Kelebihan persiapan (%)": 13.911620294599016,
+      "Total porsi sisa": 85.0,
+      "Hari kehabisan": 24,
+      "Pembeli tidak terlayani": 84.0,
+      "Biaya (Rp)": 1098500.0
+    },
+    {
+      "cadangan": 1,
+      "Rata-rata disiapkan": 11.35593220338983,
+      "Kelebihan persiapan (%)": 17.91044776119403,
+      "Total porsi sisa": 120.0,
+      "Hari kehabisan": 20,
+      "Pembeli tidak terlayani": 60.0,
+      "Biaya (Rp)": 1170000.0
+    },
+    {
+      "cadangan": 2,
+      "Rata-rata disiapkan": 12.35593220338983,
+      "Kelebihan persiapan (%)": 21.810699588477366,
+      "Total porsi sisa": 159.0,
+      "Hari kehabisan": 16,
+      "Pembeli tidak terlayani": 40.0,
+      "Biaya (Rp)": 1293500.0
+    },
+    {
+      "cadangan": 3,
+      "Rata-rata disiapkan": 13.35593220338983,
+      "Kelebihan persiapan (%)": 25.63451776649746,
+      "Total porsi sisa": 202.0,
+      "Hari kehabisan": 10,
+      "Pembeli tidak terlayani": 24.0,
+      "Biaya (Rp)": 1469000.0
+    },
+    {
+      "cadangan": 4,
+      "Rata-rata disiapkan": 14.35593220338983,
+      "Kelebihan persiapan (%)": 29.634002361275087,
+      "Total porsi sisa": 251.0,
+      "Hari kehabisan": 3,
+      "Pembeli tidak terlayani": 14.0,
+      "Biaya (Rp)": 1722500.0
+    },
+    {
+      "cadangan": 5,
+      "Rata-rata disiapkan": 15.35593220338983,
+      "Kelebihan persiapan (%)": 33.88520971302428,
+      "Total porsi sisa": 307.0,
+      "Hari kehabisan": 2,
+      "Pembeli tidak terlayani": 11.0,
+      "Biaya (Rp)": 2067000.0
+    }
+  ],
+  "ma7": [
+    {
+      "cadangan": 0,
+      "Rata-rata disiapkan": 10.745762711864407,
+      "Kelebihan persiapan (%)": 15.141955835962145,
+      "Total porsi sisa": 96.0,
+      "Hari kehabisan": 20,
+      "Pembeli tidak terlayani": 72.0,
+      "Biaya (Rp)": 1092000.0
+    },
+    {
+      "cadangan": 1,
+      "Rata-rata disiapkan": 11.745762711864407,
+      "Kelebihan persiapan (%)": 19.480519480519483,
+      "Total porsi sisa": 135.0,
+      "Hari kehabisan": 16,
+      "Pembeli tidak terlayani": 52.0,
+      "Biaya (Rp)": 1215500.0
+    },
+    {
+      "cadangan": 2,
+      "Rata-rata disiapkan": 12.745762711864407,
+      "Kelebihan persiapan (%)": 23.670212765957448,
+      "Total porsi sisa": 178.0,
+      "Hari kehabisan": 11,
+      "Pembeli tidak terlayani": 36.0,
+      "Biaya (Rp)": 1391000.0
+    },
+    {
+      "cadangan": 3,
+      "Rata-rata disiapkan": 13.745762711864407,
+      "Kelebihan persiapan (%)": 27.866831072749694,
+      "Total porsi sisa": 226.0,
+      "Hari kehabisan": 9,
+      "Pembeli tidak terlayani": 25.0,
+      "Biaya (Rp)": 1631500.0
+    },
+    {
+      "cadangan": 4,
+      "Rata-rata disiapkan": 14.745762711864407,
+      "Kelebihan persiapan (%)": 31.724137931034484,
+      "Total porsi sisa": 276.0,
+      "Hari kehabisan": 5,
+      "Pembeli tidak terlayani": 16.0,
+      "Biaya (Rp)": 1898000.0
+    },
+    {
+      "cadangan": 5,
+      "Rata-rata disiapkan": 15.745762711864407,
+      "Kelebihan persiapan (%)": 35.522066738428414,
+      "Total porsi sisa": 330.0,
+      "Hari kehabisan": 5,
+      "Pembeli tidak terlayani": 11.0,
+      "Biaya (Rp)": 2216500.0
+    }
+  ],
+  "pemilik": {
+    "Rata-rata disiapkan": 13.728813559322035,
+    "Kelebihan persiapan (%)": 27.77777777777778,
+    "Total porsi sisa": 225.0,
+    "Hari kehabisan": 9.0,
+    "Pembeli tidak terlayani": 25.0,
+    "Biaya (Rp)": 1625000.0
+  },
+  "terpilih": { "Regresi linear": 2, "Decision tree": 2, "Rata-rata 7 hari": 3 }
+}
